@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+
+<html lang="it">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>DAYFLOW AI</title>
+
+<style>
+
+*{box-sizing:border-box}
+
+body{margin:0;padding:20px;background:#11111b;color:white;font-family:Arial}
+
+main{max-width:500px;margin:auto}
+
+header{text-align:center;padding:25px}
+
+h1{color:#a78bfa;font-size:34px}
+
+.card{background:#211f30;padding:20px;border-radius:18px;margin:15px 0}
+
+label{display:block;margin:15px 0 7px}
+
+input,textarea,select{width:100%;padding:13px;border-radius:10px;border:1px solid #555;background:#11111b;color:white;font-size:16px}
+
+textarea{height:110px}
+
+button{width:100%;padding:15px;margin-top:15px;border:0;border-radius:10px;background:#8b5cf6;color:white;font-weight:bold;font-size:16px}
+
+.result{white-space:pre-wrap;line-height:1.6;overflow-wrap:anywhere}
+
+</style>
+
+</head>
+
+<body>
+
+<main>
+
+<header>
+
+<h1>DAYFLOW AI</h1>
+
+<p>Your day. Your goals. Your AI.</p
+</header>
+
+<section class="card">
+
+<h2 id="title">Organizza la tua giornata</h2>
+
+<label>Language / Lingua</label>
+
+<select id="lang">
+
+<option value="it">Italiano</option>
+
+<option value="en">English</option>
+
+</select>
+
+<label id="l1">Ore disponibili</label>
+
+<input id="hours" type="number" value="6">
+
+<label id="l2">Il tuo obiettivo</label>
+
+<input id="goal" placeholder="Il tuo obiettivo">
+
+<label id="l3">I tuoi impegni</label>
+
+<textarea id="tasks"></textarea>
+
+<button onclick="generate()" id="btn">Genera il programma</button>
+
+</section>
+
+<section class="card" id="output" hidden>
+
+<h2 id="resultTitle">Il tuo programma</h2>
+
+<p class="result" id="result"></p>
+
+<button onclick="copyText()" id="copy">Copia prompt</button>
+
+<button onclick="window.open('https://chatgpt.com')">Apri ChatGPT</button></section>
+</body>
+
+</html>
